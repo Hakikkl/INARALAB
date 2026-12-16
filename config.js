@@ -13,7 +13,7 @@ window.SITE_CONFIG = {
 
   /* Coordonnées affichées en bas de page. Laissez "" pour masquer une ligne. */
   contact: {
-    phone: "",        // ex : "+212 6 12 34 56 78"
+    phone: "+212 720164074",        // ex : "+212 6 12 34 56 78"
     email: "",        // ex : "contact@inaralab.ma"
     address: "",      // ex : "Rue ..., Fès"
     hours: "",        // ex : "Lun-Sam, 10h-19h"
