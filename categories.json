@@ -1,0 +1,218 @@
+[
+ {
+  "id": "cartes-arduino",
+  "name": "Cartes Arduino",
+  "section": "Cartes & modules",
+  "icon": "board"
+ },
+ {
+  "id": "raspberry-pi",
+  "name": "Raspberry Pi",
+  "section": "Cartes & modules",
+  "icon": "chip"
+ },
+ {
+  "id": "esp-iot",
+  "name": "ESP32, ESP8266 & cartes IoT",
+  "section": "Cartes & modules",
+  "icon": "wifi"
+ },
+ {
+  "id": "shields",
+  "name": "Shields & modules d'interface",
+  "section": "Cartes & modules",
+  "icon": "stack"
+ },
+ {
+  "id": "programmateurs",
+  "name": "Programmateurs USB-TTL",
+  "section": "Cartes & modules",
+  "icon": "usb"
+ },
+ {
+  "id": "communication",
+  "name": "Bluetooth, WiFi, GSM & radio",
+  "section": "Cartes & modules",
+  "icon": "antenna"
+ },
+ {
+  "id": "capteurs-distance",
+  "name": "Capteurs de distance & présence",
+  "section": "Capteurs",
+  "icon": "radar"
+ },
+ {
+  "id": "capteurs-temperature",
+  "name": "Capteurs de température & humidité",
+  "section": "Capteurs",
+  "icon": "thermo"
+ },
+ {
+  "id": "capteurs-env",
+  "name": "Capteurs de gaz, eau & flamme",
+  "section": "Capteurs",
+  "icon": "drop"
+ },
+ {
+  "id": "capteurs-electrique",
+  "name": "Capteurs de courant & tension",
+  "section": "Capteurs",
+  "icon": "bolt"
+ },
+ {
+  "id": "capteurs-lumiere",
+  "name": "Capteurs de lumière & couleur",
+  "section": "Capteurs",
+  "icon": "sun"
+ },
+ {
+  "id": "capteurs-pression",
+  "name": "Capteurs de pression",
+  "section": "Capteurs",
+  "icon": "gauge"
+ },
+ {
+  "id": "capteurs-position",
+  "name": "Capteurs de position, IMU & GPS",
+  "section": "Capteurs",
+  "icon": "compass"
+ },
+ {
+  "id": "capteurs-contact",
+  "name": "Capteurs magnétiques, tactiles & vibration",
+  "section": "Capteurs",
+  "icon": "touch"
+ },
+ {
+  "id": "relais",
+  "name": "Relais",
+  "section": "Commande & puissance",
+  "icon": "relay"
+ },
+ {
+  "id": "drivers",
+  "name": "Drivers moteurs & variateurs",
+  "section": "Commande & puissance",
+  "icon": "driver"
+ },
+ {
+  "id": "moteurs",
+  "name": "Moteurs & servomoteurs",
+  "section": "Commande & puissance",
+  "icon": "motor"
+ },
+ {
+  "id": "pompes",
+  "name": "Pompes, électrovannes & serrures",
+  "section": "Commande & puissance",
+  "icon": "pump"
+ },
+ {
+  "id": "robots",
+  "name": "Châssis & kits robotiques",
+  "section": "Commande & puissance",
+  "icon": "robot"
+ },
+ {
+  "id": "alimentations",
+  "name": "Alimentations & chargeurs",
+  "section": "Énergie",
+  "icon": "plug"
+ },
+ {
+  "id": "convertisseurs",
+  "name": "Convertisseurs de tension",
+  "section": "Énergie",
+  "icon": "converter"
+ },
+ {
+  "id": "batteries",
+  "name": "Batteries, piles & solaire",
+  "section": "Énergie",
+  "icon": "battery"
+ },
+ {
+  "id": "affichage",
+  "name": "Afficheurs & LED",
+  "section": "Affichage & audio",
+  "icon": "display"
+ },
+ {
+  "id": "audio",
+  "name": "Audio & amplificateurs",
+  "section": "Affichage & audio",
+  "icon": "speaker"
+ },
+ {
+  "id": "semiconducteurs",
+  "name": "Diodes & transistors",
+  "section": "Composants",
+  "icon": "diode"
+ },
+ {
+  "id": "circuits-integres",
+  "name": "Circuits intégrés",
+  "section": "Composants",
+  "icon": "ic"
+ },
+ {
+  "id": "passifs",
+  "name": "Résistances & potentiomètres",
+  "section": "Composants",
+  "icon": "resistor"
+ },
+ {
+  "id": "interrupteurs",
+  "name": "Boutons & interrupteurs",
+  "section": "Composants",
+  "icon": "switch"
+ },
+ {
+  "id": "connecteurs",
+  "name": "Connecteurs & borniers",
+  "section": "Câblage",
+  "icon": "connector"
+ },
+ {
+  "id": "cables",
+  "name": "Câbles",
+  "section": "Câblage",
+  "icon": "cable"
+ },
+ {
+  "id": "prototypage",
+  "name": "Breadboards & circuits imprimés",
+  "section": "Atelier",
+  "icon": "breadboard"
+ },
+ {
+  "id": "refroidissement",
+  "name": "Dissipateurs & ventilation",
+  "section": "Atelier",
+  "icon": "fan"
+ },
+ {
+  "id": "instruments",
+  "name": "Instruments de mesure",
+  "section": "Atelier",
+  "icon": "meter"
+ },
+ {
+  "id": "outils",
+  "name": "Outils & soudure",
+  "section": "Atelier",
+  "icon": "tools"
+ },
+ {
+  "id": "kits",
+  "name": "Kits & assortiments",
+  "section": "Kits",
+  "icon": "kit"
+ },
+ {
+  "id": "autres",
+  "name": "Autres produits à classer",
+  "section": "Autres",
+  "icon": "box"
+ }
+]

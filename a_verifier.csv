@@ -1,0 +1,7 @@
+﻿id;page_du_catalogue;nom;prix_dh;raison
+P0309;46;Roue Pour Voiture 2WD/4WD;20,00;L'image du PDF montre un circuit intégré (puce), pas une roue : remplacer l'image.
+P0383;57;Module Régulateur de Tension 3.3V 800mA;12,00;Même nom qu'un autre produit : P0384 (15,00 DH). Vérifier s'il s'agit d'un doublon ou d'une variante.
+P0384;57;Module Régulateur de Tension 3.3V 800mA;15,00;Même nom qu'un autre produit : P0383 (12,00 DH). Vérifier s'il s'agit d'un doublon ou d'une variante.
+P0405;59;Chargeur Universel de batteries avec LCD;25,00;Prix 25 DH très inférieur à celui du chargeur universel AA/AAA/9V (250 DH) : vérifier le prix.
+P0728;151;Dr Pen Ultima N2 Microneedling - Dr Pen Ultima N2;450,00;Produit de soin (microneedling), hors du domaine électronique : masqué par défaut (visible=false). Décidez de le garder ou de le retirer.
+P0729;151;Dr Pen Ultima N2 Microneedling - Cartouche 12 aiguilles;20,00;Produit de soin (microneedling), hors du domaine électronique : masqué par défaut (visible=false). Décidez de le garder ou de le retirer.

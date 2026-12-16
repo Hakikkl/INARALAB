@@ -1,0 +1,11 @@
+# En-têtes HTTP pour Netlify (pris en compte aussi avec le glisser-déposer du dossier « site »)
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: DENY
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+
+# Les images changent rarement : cache d'un jour (remplacer une image se voit sous 24 h)
+/images/*
+  Cache-Control: public, max-age=86400

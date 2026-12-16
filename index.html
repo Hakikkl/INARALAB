@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>INARA LAB | Composants électroniques, Arduino, capteurs et robotique</title>
+  <meta name="description" content="Catalogue de composants électroniques pour étudiants, makers et projets universitaires : Arduino, ESP32, capteurs, moteurs, alimentations. Commande par WhatsApp.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="INARA LAB | Composants électroniques">
+  <meta property="og:description" content="Arduino, ESP32, capteurs, moteurs, alimentations et composants. Choisissez, puis commandez sur WhatsApp.">
+  <meta property="og:image" content="images/ui/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/ui/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="images/ui/favicon-64.png">
+  <link rel="apple-touch-icon" href="images/ui/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Michroma&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Icônes (sprite SVG). Les catégories utilisent le nom d'icône défini dans data/categories.json -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <defs><g id="i-fill" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></g></defs>
+  <symbol id="i-board" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 10h3v4H7zM13 9h5M13 12h5M13 15h3"/></symbol>
+  <symbol id="i-chip" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="1.5"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></symbol>
+  <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M3 9a14 14 0 0 1 18 0M6 12.5a9.5 9.5 0 0 1 12 0M9 16a5 5 0 0 1 6 0"/><circle cx="12" cy="19" r="1"/></symbol>
+  <symbol id="i-stack" viewBox="0 0 24 24"><path d="M12 4l9 4-9 4-9-4 9-4zM3 12l9 4 9-4M3 16l9 4 9-4"/></symbol>
+  <symbol id="i-usb" viewBox="0 0 24 24"><path d="M12 3v15M12 9l4-2.5M12 13l-4-2.5"/><circle cx="12" cy="20" r="1.5"/><rect x="15" y="3.5" width="3" height="3"/><circle cx="7" cy="9.5" r="1.5"/></symbol>
+  <symbol id="i-antenna" viewBox="0 0 24 24"><path d="M12 12v9M8 21h8M7.5 7.5a6 6 0 0 0 0 8M16.5 7.5a6 6 0 0 1 0 8M4.5 5a10 10 0 0 0 0 13M19.5 5a10 10 0 0 1 0 13"/><circle cx="12" cy="11" r="1.4"/></symbol>
+  <symbol id="i-radar" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12l6-6"/></symbol>
+  <symbol id="i-thermo" viewBox="0 0 24 24"><path d="M10 14V5a2 2 0 0 1 4 0v9a4 4 0 1 1-4 0z"/><path d="M12 9v7"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 3L5 13h6l-1 8 8-10h-6l1-8z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6L7 7M17 17l1.4 1.4M18.4 5.6L17 7M7 17l-1.4 1.4"/></symbol>
+  <symbol id="i-gauge" viewBox="0 0 24 24"><path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/><circle cx="12" cy="17" r="1"/></symbol>
+  <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5 5-2z"/></symbol>
+  <symbol id="i-touch" viewBox="0 0 24 24"><path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V11M12 10.5a1.5 1.5 0 0 1 3 0V12a1.5 1.5 0 0 1 3 0v3.5a5.5 5.5 0 0 1-5.5 5.5H12a5 5 0 0 1-4-2l-3-4.2a1.5 1.5 0 0 1 2.3-1.8L9 15"/></symbol>
+  <symbol id="i-relay" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="14" rx="2"/><path d="M8 12h2.5M13.5 12H16M10.5 12l3-2.5"/></symbol>
+  <symbol id="i-driver" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="10" rx="2"/><path d="M7 7V4M12 7V4M17 7V4M7 17v3M12 17v3M17 17v3"/></symbol>
+  <symbol id="i-motor" viewBox="0 0 24 24"><circle cx="10" cy="12" r="6"/><circle cx="10" cy="12" r="1.5"/><path d="M16 12h6M10 3V2"/></symbol>
+  <symbol id="i-pump" viewBox="0 0 24 24"><path d="M12 3v4M8 7h8l1 4H7l1-4zM7 11v6a5 5 0 0 0 10 0v-6"/></symbol>
+  <symbol id="i-robot" viewBox="0 0 24 24"><rect x="5" y="8" width="14" height="10" rx="2"/><path d="M12 8V5M9 13h.01M15 13h.01M9 21v-3M15 21v-3"/><circle cx="12" cy="4" r="1"/></symbol>
+  <symbol id="i-plug" viewBox="0 0 24 24"><path d="M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0V8zM12 17v4"/></symbol>
+  <symbol id="i-converter" viewBox="0 0 24 24"><path d="M4 8h14l-3-3M20 16H6l3 3"/></symbol>
+  <symbol id="i-battery" viewBox="0 0 24 24"><rect x="3" y="7" width="16" height="10" rx="2"/><path d="M21 10v4M7 10v4M11 10v4"/></symbol>
+  <symbol id="i-display" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
+  <symbol id="i-speaker" viewBox="0 0 24 24"><path d="M5 10v4h3l5 4V6l-5 4H5z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/></symbol>
+  <symbol id="i-diode" viewBox="0 0 24 24"><path d="M2 12h6M16 12h6M8 7l8 5-8 5V7zM16 7v10"/></symbol>
+  <symbol id="i-ic" viewBox="0 0 24 24"><rect x="6" y="4" width="12" height="16" rx="1.5"/><path d="M3 8h3M3 12h3M3 16h3M18 8h3M18 12h3M18 16h3M10 4a2 2 0 0 0 4 0"/></symbol>
+  <symbol id="i-resistor" viewBox="0 0 24 24"><path d="M2 12h4l1.5-4 3 8 3-8 3 8 1.5-4h4"/></symbol>
+  <symbol id="i-switch" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="8" rx="4"/><circle cx="8" cy="12" r="2.2"/></symbol>
+  <symbol id="i-connector" viewBox="0 0 24 24"><rect x="4" y="9" width="10" height="6" rx="1"/><path d="M14 11h6M14 13h6M7 9V6M11 9V6"/></symbol>
+  <symbol id="i-cable" viewBox="0 0 24 24"><path d="M5 6h3a4 4 0 0 1 4 4v4a4 4 0 0 0 4 4h3"/><rect x="2" y="4.5" width="3" height="3"/><rect x="19" y="16.5" width="3" height="3"/></symbol>
+  <symbol id="i-breadboard" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h.01M11 8h.01M15 8h.01M19 8h.01M7 12h.01M11 12h.01M15 12h.01M7 16h.01M11 16h.01M15 16h.01" stroke-width="2.4"/></symbol>
+  <symbol id="i-fan" viewBox="0 0 24 24"><circle cx="12" cy="12" r="1.5"/><path d="M12 10.5C12 6 14 4 16 5s1 4-2.500 5.500M13.500 12C18 12 20 14 19 16s-4 1-5.500-2.500M12 13.500C12 18 10 20 8 19s-1-4 2.500-5.500M10.500 12C6 12 4 10 5 8s4-1 5.500 2.500"/></symbol>
+  <symbol id="i-meter" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15a5 5 0 0 1 10 0M12 15l3-3"/></symbol>
+  <symbol id="i-tools" viewBox="0 0 24 24"><path d="M14.500 6.500a4 4 0 0 0 5 5L10 21a2 2 0 0 1-3-3l7.500-11.500z"/></symbol>
+  <symbol id="i-kit" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M8 8V6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path d="M3 7l9-4 9 4v10l-9 4-9-4V7zM3 7l9 4 9-4M12 11v10"/></symbol>
+  <!-- icônes d'interface -->
+  <symbol id="u-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.500"/><path d="M16 16l5 5"/></symbol>
+  <symbol id="u-cart" viewBox="0 0 24 24"><path d="M3 4h2.500l2 11h10l2-8H7"/><circle cx="9" cy="19.500" r="1.200"/><circle cx="17" cy="19.500" r="1.200"/></symbol>
+  <symbol id="u-wa" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.800 13.500L3 21l4.600-1.200A9 9 0 1 0 12 3z"/><path d="M9 8c-.5 1.500 0 3.200 1.500 4.800S14 15.300 15.500 15l1-1.500-2-1-1 .8a4 4 0 0 1-2.300-2.300l.8-1-1-2z"/></symbol>
+  <symbol id="u-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="u-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="u-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="u-filter" viewBox="0 0 24 24"><path d="M4 6h16M7 12h10M10 18h4"/></symbol>
+  <symbol id="u-trash" viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></symbol>
+  <symbol id="u-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="u-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+  <symbol id="u-pin" viewBox="0 0 24 24"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.500"/></symbol>
+  <symbol id="u-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="u-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.600 0l3-3a4 4 0 0 0-5.600-5.600l-1 1M14 10a4 4 0 0 0-5.600 0l-3 3a4 4 0 0 0 5.600 5.600l1-1"/></symbol>
+</svg>
+
+<div id="dev-banner" class="dev-banner" hidden>
+  <span>Configuration à terminer : renseignez votre numéro WhatsApp dans <strong>config.js</strong> (champ <code>whatsappNumber</code>). Tant que ce n'est pas fait, les boutons de commande ne fonctionnent pas.</span>
+  <button type="button" class="icon-btn" data-dismiss-banner aria-label="Fermer ce message"><svg class="ico"><use href="#u-close"/></svg></button>
+</div>
+
+<header class="site-header" id="top">
+  <div class="wrap header-row">
+    <a class="brand" href="#top" aria-label="INARA LAB, retour en haut">
+      <img src="images/ui/mark.webp" alt="" width="52" height="23" class="brand-mark">
+      <span class="brand-name">INARA <span class="accent">LAB</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Navigation principale">
+      <a href="#categories">Catégories</a>
+      <a href="#catalogue">Catalogue</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button type="button" class="cart-btn" id="cart-open" aria-label="Ouvrir ma commande" hidden>
+        <svg class="ico"><use href="#u-cart"/></svg>
+        <span class="cart-label">Ma commande</span>
+        <span class="cart-count" id="cart-count" hidden>0</span>
+      </button>
+      <a class="btn btn-ghost btn-sm" href="#" data-wa-general>
+        <svg class="ico"><use href="#u-wa"/></svg><span>WhatsApp</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- ============ HERO ============ -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1 id="hero-title">Les composants de votre prochain prototype</h1>
+        <p class="hero-lead">Arduino, ESP32, capteurs, moteurs, alimentations et composants discrets pour les étudiants, les makers et les projets universitaires. Trouvez la référence, puis commandez sur WhatsApp.</p>
+
+        <form class="hero-search" role="search" id="hero-search-form">
+          <label for="hero-q" class="sr-only">Rechercher un composant</label>
+          <svg class="ico"><use href="#u-search"/></svg>
+          <input id="hero-q" type="search" placeholder="Rechercher : HC-SR04, ESP32, relais 5V, LM2596" autocomplete="off" enterkeyhint="search">
+          <button type="submit" class="btn btn-primary">Chercher</button>
+        </form>
+        <div class="quick-search" aria-label="Recherches fréquentes">
+          <span>Souvent demandé</span>
+          <button type="button" data-search="arduino">Arduino</button>
+          <button type="button" data-search="esp32">ESP32</button>
+          <button type="button" data-search="servo">Servomoteur</button>
+          <button type="button" data-search="relais">Relais</button>
+          <button type="button" data-search="lm2596">LM2596</button>
+          <button type="button" data-search="capteur">Capteur</button>
+        </div>
+        <p class="hero-meta" id="hero-meta"></p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <img src="images/ui/logo.webp" alt="" width="900" height="428" class="hero-logo">
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CATÉGORIES ============ -->
+  <section class="section" id="categories" aria-labelledby="cat-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="cat-title">Parcourir par catégorie</h2>
+        <p>Choisissez un rayon pour filtrer le catalogue.</p>
+      </div>
+      <div class="cat-grid" id="cat-grid"></div>
+    </div>
+  </section>
+
+  <!-- ============ CATALOGUE ============ -->
+  <section class="section section-catalogue" id="catalogue" aria-labelledby="cata-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="cata-title">Catalogue</h2>
+        <p>Les prix sont en dirhams (DH). La disponibilité est confirmée lors de la commande sur WhatsApp.</p>
+      </div>
+
+      <div class="layout">
+        <div class="scrim" id="scrim" hidden></div>
+        <aside class="filters" id="filters" aria-label="Filtres">
+          <div class="filters-head">
+            <h3>Filtres</h3>
+            <button type="button" class="icon-btn filters-close" id="filters-close" aria-label="Fermer les filtres"><svg class="ico"><use href="#u-close"/></svg></button>
+          </div>
+
+          <div class="filter-block">
+            <label class="filter-title" for="price-min">Prix (DH)</label>
+            <div class="price-row">
+              <input id="price-min" type="number" inputmode="numeric" min="0" placeholder="Min">
+              <span aria-hidden="true">à</span>
+              <input id="price-max" type="number" inputmode="numeric" min="0" placeholder="Max" aria-label="Prix maximum en DH">
+            </div>
+            <div class="price-chips" id="price-chips">
+              <button type="button" data-min="" data-max="10">Moins de 10</button>
+              <button type="button" data-min="10" data-max="50">10 à 50</button>
+              <button type="button" data-min="50" data-max="150">50 à 150</button>
+              <button type="button" data-min="150" data-max="">Plus de 150</button>
+            </div>
+          </div>
+
+          <div class="filter-block">
+            <span class="filter-title">Catégories</span>
+            <nav class="cat-list" id="cat-list" aria-label="Catégories"></nav>
+          </div>
+
+          <div class="filters-foot">
+            <button type="button" class="btn btn-primary" id="filters-apply">Voir les résultats</button>
+          </div>
+        </aside>
+
+        <div class="results">
+          <div class="toolbar">
+            <div class="toolbar-search">
+              <svg class="ico"><use href="#u-search"/></svg>
+              <label for="q" class="sr-only">Rechercher par nom de produit</label>
+              <input id="q" type="search" placeholder="Rechercher par nom ou référence" autocomplete="off">
+            </div>
+            <button type="button" class="btn btn-ghost filters-toggle" id="filters-open"><svg class="ico"><use href="#u-filter"/></svg><span>Filtres</span><span class="badge" id="filters-badge" hidden>0</span></button>
+            <div class="toolbar-sort">
+              <label for="sort">Trier</label>
+              <select id="sort">
+                <option value="default">Ordre du catalogue</option>
+                <option value="price-asc">Prix croissant</option>
+                <option value="price-desc">Prix décroissant</option>
+                <option value="name">Nom A à Z</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="status-row">
+            <p class="count" id="count" aria-live="polite"></p>
+            <button type="button" class="link-btn" id="reset" hidden>Réinitialiser les filtres</button>
+          </div>
+
+          <div class="grid" id="grid"></div>
+          <div class="more"><button type="button" class="btn btn-ghost" id="more" hidden>Afficher plus</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ COMMENT COMMANDER + CONTACT ============ -->
+  <section class="section section-contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap contact-grid">
+      <div>
+        <h2 id="contact-title">Commander sur WhatsApp</h2>
+        <ol class="steps">
+          <li><strong>Choisissez</strong> vos produits et la quantité.</li>
+          <li><strong>Envoyez</strong> : le message est déjà rédigé avec le nom, la référence et le prix.</li>
+          <li><strong>Confirmez</strong> la disponibilité, le paiement et la livraison avec nous.</li>
+        </ol>
+        <a class="btn btn-primary" href="#" data-wa-general><svg class="ico"><use href="#u-wa"/></svg><span>Nous écrire sur WhatsApp</span></a>
+      </div>
+      <ul class="contact-list" id="contact-list" aria-label="Coordonnées"></ul>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <p>© <span id="year"></span> INARA LAB. Prix en dirhams (DH), sous réserve de disponibilité.</p>
+    <a href="#top">Retour en haut</a>
+  </div>
+</footer>
+
+<a class="wa-float" href="#" data-wa-general aria-label="Écrire sur WhatsApp"><svg class="ico"><use href="#u-wa"/></svg></a>
+
+<!-- ============ FICHE PRODUIT ============ -->
+<dialog class="product-dialog" id="product-dialog" aria-labelledby="pd-title">
+  <button type="button" class="icon-btn dialog-close" data-close aria-label="Fermer"><svg class="ico"><use href="#u-close"/></svg></button>
+  <div class="pd-body" id="pd-body"></div>
+</dialog>
+
+<!-- ============ PANIER ============ -->
+<dialog class="drawer" id="cart-dialog" aria-labelledby="cart-title">
+  <div class="drawer-head">
+    <h2 id="cart-title">Ma commande</h2>
+    <button type="button" class="icon-btn" data-close aria-label="Fermer"><svg class="ico"><use href="#u-close"/></svg></button>
+  </div>
+  <div class="drawer-body" id="cart-body"></div>
+  <div class="drawer-foot" id="cart-foot"></div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
